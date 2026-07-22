@@ -120,6 +120,8 @@ Predicts match outcome at three checkpoints during the 2nd innings chase.
 
 ## ⚙️ Setup
 
+> **Note:** `IPL.csv` is not included due to file size. Download from [Kaggle](https://www.kaggle.com/datasets/patrickb1912/ipl-complete-dataset-20082020) and place in `data/`.
+
 ```bash
 git clone https://github.com/YOUR_USERNAME/ipl-match-predictor
 cd ipl-match-predictor
