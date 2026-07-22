@@ -123,7 +123,7 @@ Predicts match outcome at three checkpoints during the 2nd innings chase.
 > **Note:** `IPL.csv` is not included due to file size. Download from [Kaggle](https://www.kaggle.com/datasets/patrickb1912/ipl-complete-dataset-20082020) and place in `data/`.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ipl-match-predictor
+git clone https://github.com/shreyabjadhav/IPL-Match-Outcome-Predictor
 cd ipl-match-predictor
 pip install -r requirements.txt
 ```
@@ -156,7 +156,7 @@ joblib
 
 ## 👤 About
 
-Built by **Shreya Jadhav** — 2nd year CSE student at GM Institute of Technology, Bengaluru.  
+Built by **Shreya Jadhav** — 2nd year CSE student at GM Institute of Technology, Davangere.  
 Targeting ML Engineer / Applied AI roles at product-based companies.
 
-[GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](https://linkedin.com/in/YOUR_PROFILE)
+[GitHub](https://github.com/ShreyaBJadhav) · [LinkedIn](https://www.linkedin.com/in/shreya-jadhav-670b4632b/)
